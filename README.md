@@ -66,3 +66,26 @@ Recordings of the modeling process.
 (Part 8) : https://lapse.hackclub.com/timelapse/fq1xwijtmQ7n
 
 (Part 9) : https://lapse.hackclub.com/timelapse/HmNsoL8CN1Rt
+
+## Bill of Materials (BOM)
+
+The dice set consists of five individually printable dice manufactured using PLA filament.
+
+| Component | Filament Colors | Estimated Filament (g) | Estimated Material Cost (USD) |
+|---|---|---:|---:|
+| D4 | Yellow / Black | 1.20 | $0.02 |
+| D6 (Numbered) | Red / White | 2.96 | $0.06 |
+| D6 (Dotted) | White / Black | 2.98 | $0.06 |
+| D8 | Green / White | 0.67 | $0.01 |
+| D10 | Blue / White | 1.09 | $0.02 |
+| **Total** | **6 colors** | **8.90** | **$0.17** |
+
+### Costing assumptions
+- Material: PLA filament.
+- Manufacturing: FDM 3D printing.
+- Estimated multicolor consumption includes a 20% allowance over baseline single-color slicer estimates.
+- Material costs are approximate and based on the slicer's displayed material costs.
+- Actual consumption and costs vary depending on printer, slicer settings, filament prices, and color-change waste.
+- Printing electricity and machine depreciation are excluded.
+- Reference printing times are based on single-color slicing estimates.
+
