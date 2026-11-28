@@ -19,6 +19,14 @@ A collection of 3D CAD models for Dungeons & Dragons dice, designed in Onshape.
 - [ ] D12
 - [ ] D20
 
+## Notes about the Dice
+
+- Refer to DesignNotes.md in the "model" folder.
+
+## Timeline
+
+- Refer to JOURNAL.md for a full overview of what I did each day of this project.
+
 ## Tools
 
 Onshape — CAD modeling
