@@ -2,6 +2,8 @@
 
 A collection of 3D CAD models for Dungeons & Dragons dice, designed in Onshape.
 
+[Printables] (https://www.printables.com/model/1933508-custom-3d-printable-dice-set-d4-d6-d8-d10)
+
 ## Project Goals
 
 - Design polyhedral dice.
