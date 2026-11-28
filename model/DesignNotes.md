@@ -4,10 +4,11 @@ This folder contains links to my Onshape models and notes on how I designed each
 
 | Die | Status | Onshape Model |
 |---|---|---|
-| D4 | Complete | [View Model](PASTE_D4_LINK_HERE) |
-| D6 | Complete | [View Model](PASTE_D6_LINK_HERE) |
-| D8 | Complete | [View Model](PASTE_D8_LINK_HERE) |
-| D10 | Complete | [View Model](PASTE_D10_LINK_HERE) |
+| D4 | Complete | [View Model]((https://cad.onshape.com/documents/1657f285e516a60160a989db/w/d94fe8363fa154f493dbeb43/e/f158dc130be8753bdfe30f37?renderMode=0&uiState=6b0b149751e83be293b261fc)) |
+| D6 (Numbered) | Complete | [View Model]((https://cad.onshape.com/documents/1657f285e516a60160a989db/w/d94fe8363fa154f493dbeb43/e/d03bd94e55059e53b3889cf2?renderMode=0&uiState=6b0b14d051e83be293b262c2)) |
+| D6 (Dotted) | Complete | [View Model]((https://cad.onshape.com/documents/1657f285e516a60160a989db/w/d94fe8363fa154f493dbeb43/e/7b16ef0b8effefe8ba2ba932?renderMode=0&uiState=6b0b151551e83be293b263ec)) |
+| D8 | Complete | [View Model](https://cad.onshape.com/documents/1657f285e516a60160a989db/w/d94fe8363fa154f493dbeb43/e/972a5154a827f199efe7d817?renderMode=0&uiState=6b0b152b51e83be293b26401) |
+| D10 | Complete | [View Model](https://cad.onshape.com/documents/1657f285e516a60160a989db/w/d94fe8363fa154f493dbeb43/e/bfed4e27f1bf99dcf6c823b3?renderMode=0&uiState=6b0b155751e83be293b264a5) |
 | D12 | Planned | — |
 | D20 | Planned | — |
 
