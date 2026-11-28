@@ -19,7 +19,46 @@ A collection of 3D CAD models for Dungeons & Dragons dice, designed in Onshape.
 - [ ] D12
 - [ ] D20
 
-## Notes about the Dice
+## Bill of Materials (BOM)
+
+The dice set consists of five individually printable dice manufactured using PLA filament.
+
+| Component | Filament Colors | Estimated Filament (g) | Estimated Material Cost (USD) |
+|---|---|---:|---:|
+| D4 | Yellow / Black | 1.20 | $0.02 |
+| D6 (Numbered) | Red / White | 2.96 | $0.06 |
+| D6 (Dotted) | White / Black | 2.98 | $0.06 |
+| D8 | Green / White | 0.67 | $0.01 |
+| D10 | Blue / White | 1.09 | $0.02 |
+| **Total** | **6 colors** | **8.90** | **$0.17** |
+
+### Costing assumptions
+- Material: PLA filament.
+- Manufacturing: FDM 3D printing.
+- Estimated multicolor consumption includes a 20% allowance over baseline single-color slicer estimates.
+- Material costs are approximate and based on the slicer's displayed material costs.
+- Actual consumption and costs vary depending on printer, slicer settings, and filament prices.
+- Reference printing times are based on single-color slicing estimates.
+
+## How to Print
+
+**NOTICE:**
+- These are recommended starting settings, not guaranteed settings for every printer. Adjust as needed for your printer and filament.
+- The filament estimates in the BOM are reference values; actual usage may vary.
+- Numbers and dots are intended to be painted after printing. Paint is not included in the filament cost estimates.
+
+1. **Download the files:** Choose the STL file for the die you want to print.
+2. **Load into your slicer:** Import the STL into your preferred slicer and select your printer and PLA filament profile.
+3. **Check print settings:** A 0.4 mm nozzle and 0.20 mm layer height are recommended starting points. Use the support settings indicated below:
+   - **D4:** Supports - disabled
+   - **D6 (numbered):** Supports - disabled
+   - **D6 (dotted):** Supports - disabled
+   - **D8:** Supports - enabled
+   - **D10:** Supports - enabled
+4. **Slice and print:** Preview the sliced model to check for errors, then print using your selected settings.
+5. **Finish the die:** Remove any supports, if applicable. Use paint to fill in the numbers or dots, then allow it to dry.
+
+## Notes about the Models
 
 - Please refer to DesignNotes.md in the "model" folder.
 
@@ -66,26 +105,3 @@ Recordings of the modeling process.
 (Part 8) : https://lapse.hackclub.com/timelapse/fq1xwijtmQ7n
 
 (Part 9) : https://lapse.hackclub.com/timelapse/HmNsoL8CN1Rt
-
-## Bill of Materials (BOM)
-
-The dice set consists of five individually printable dice manufactured using PLA filament.
-
-| Component | Filament Colors | Estimated Filament (g) | Estimated Material Cost (USD) |
-|---|---|---:|---:|
-| D4 | Yellow / Black | 1.20 | $0.02 |
-| D6 (Numbered) | Red / White | 2.96 | $0.06 |
-| D6 (Dotted) | White / Black | 2.98 | $0.06 |
-| D8 | Green / White | 0.67 | $0.01 |
-| D10 | Blue / White | 1.09 | $0.02 |
-| **Total** | **6 colors** | **8.90** | **$0.17** |
-
-### Costing assumptions
-- Material: PLA filament.
-- Manufacturing: FDM 3D printing.
-- Estimated multicolor consumption includes a 20% allowance over baseline single-color slicer estimates.
-- Material costs are approximate and based on the slicer's displayed material costs.
-- Actual consumption and costs vary depending on printer, slicer settings, filament prices, and color-change waste.
-- Printing electricity and machine depreciation are excluded.
-- Reference printing times are based on single-color slicing estimates.
-
