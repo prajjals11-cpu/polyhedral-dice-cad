@@ -1,6 +1,6 @@
 # CAD Models and Design Notes
 
-This folder contains links to my Onshape models and notes on how I designed each die. I am documenting the modeling process, the problems I ran into, and the changes I made to get each model working.
+This folder contains links to my Onshape models and notes on how I designed each die. Here, I documented the modeling process, the problems I ran into, and the changes I made to get each model working.
 
 | Die | Status | Onshape Model |
 |---|---|---|
