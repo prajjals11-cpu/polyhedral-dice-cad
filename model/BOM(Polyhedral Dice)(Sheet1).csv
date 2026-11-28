@@ -1,6 +1,6 @@
 Part Number,Component,Quantity,Body Material,Body Color,Detail Material,Detail Color,Baseline Filament (g),Estimated Multicolor Filament (g),Estimated Filament Cost (USD),Reference Print Time,Supports
-DICE-001,D4 Tetrahedral Die,1,PLA,Yellow,PLA,Black,1,1.2,$0.02 ,16m 59s,No
-DICE-002,D6 Numbered Die,1,PLA,Red,PLA,White,2.47,2.96,$0.06 ,19m 40s,No
-DICE-003,D6 Dotted Die,1,PLA,White,PLA,Black,2.48,2.98,$0.06 ,20m 09s,No
-DICE-004,D8 Octahedral Die,1,PLA,Green,PLA,White,0.56,0.67,$0.01 ,14m 02s,Yes
-DICE-005,D10 Pentagonal Trapezohedron,1,PLA,Blue,PLA,White,0.91,1.09,$0.02 ,16m 19s,Yes
+DICE-001,D4 Tetrahedral Die,1,PLA,Yellow,Arylic Paint,Black,1,1.2,$0.02 ,16m 59s,No
+DICE-002,D6 Numbered Die,1,PLA,Red,Acrylic Paint,White,2.47,2.96,$0.06 ,19m 40s,No
+DICE-003,D6 Dotted Die,1,PLA,White,Acrylic Paint,Black,2.48,2.98,$0.06 ,20m 09s,No
+DICE-004,D8 Octahedral Die,1,PLA,Green,Acrylic Paint,White,0.56,0.67,$0.01 ,14m 02s,Yes
+DICE-005,D10 Pentagonal Trapezohedron,1,PLA,Blue,Acrylic Paint,White,0.91,1.09,$0.02 ,16m 19s,Yes
